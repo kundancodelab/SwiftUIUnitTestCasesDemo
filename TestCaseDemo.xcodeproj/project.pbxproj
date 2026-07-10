@@ -35,6 +35,8 @@
 		B5C521D0300172D50081E65C /* SignUpResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521CF300172D50081E65C /* SignUpResponse.swift */; };
 		B5C521D2300172E40081E65C /* SignUpData.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521D1300172E40081E65C /* SignUpData.swift */; };
 		B5C521D4300174E60081E65C /* SignUpValidationUnitTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521D3300174E60081E65C /* SignUpValidationUnitTests.swift */; };
+		B5C521D83001764E0081E65C /* SignUpViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521D73001764E0081E65C /* SignUpViewModel.swift */; };
+		B5C521DA300176570081E65C /* SignUpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521D9300176570081E65C /* SignUpView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -78,6 +80,8 @@
 		B5C521CF300172D50081E65C /* SignUpResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpResponse.swift; sourceTree = "<group>"; };
 		B5C521D1300172E40081E65C /* SignUpData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpData.swift; sourceTree = "<group>"; };
 		B5C521D3300174E60081E65C /* SignUpValidationUnitTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpValidationUnitTests.swift; sourceTree = "<group>"; };
+		B5C521D73001764E0081E65C /* SignUpViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpViewModel.swift; sourceTree = "<group>"; };
+		B5C521D9300176570081E65C /* SignUpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -187,6 +191,7 @@
 			isa = PBXGroup;
 			children = (
 				B5BD26463000EF15000F9B8F /* LoginView.swift */,
+				B5C521D9300176570081E65C /* SignUpView.swift */,
 			);
 			path = View;
 			sourceTree = "<group>";
@@ -195,6 +200,7 @@
 			isa = PBXGroup;
 			children = (
 				B5BD26443000EF0E000F9B8F /* LoginViewModel.swift */,
+				B5C521D73001764E0081E65C /* SignUpViewModel.swift */,
 			);
 			path = ViewModel;
 			sourceTree = "<group>";
@@ -470,6 +476,7 @@
 				B5BD264B3000F028000F9B8F /* LoginValidation.swift in Sources */,
 				B5C521D0300172D50081E65C /* SignUpResponse.swift in Sources */,
 				B5BD26543000F0CC000F9B8F /* RequestPasswordValidation.swift in Sources */,
+				B5C521DA300176570081E65C /* SignUpView.swift in Sources */,
 				B5BD26413000EED3000F9B8F /* LoginResponse.swift in Sources */,
 				B5BD26433000EEFD000F9B8F /* LoginData.swift in Sources */,
 				B5BD26523000F0C2000F9B8F /* SignupValidation.swift in Sources */,
@@ -484,6 +491,7 @@
 				B5C521D2300172E40081E65C /* SignUpData.swift in Sources */,
 				B5C521BE300172070081E65C /* APIErrorResponse.swift in Sources */,
 				B5C521CB300172340081E65C /* NavigationRouter.swift in Sources */,
+				B5C521D83001764E0081E65C /* SignUpViewModel.swift in Sources */,
 				B5C521BF300172070081E65C /* AuthenticationEndpoints.swift in Sources */,
 				B5C521C0300172070081E65C /* DataError.swift in Sources */,
 			);
