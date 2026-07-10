@@ -9,13 +9,13 @@ import Foundation
 import Foundation
 
 
-struct SignUpResponse : Decodable {
+struct SignUpResponse : Codable {
 
     let errorMessage: String?
     let data: SignUpResponseData?
 }
 
-struct SignUpResponseData : Decodable
+struct SignUpResponseData : Codable
 {
     let userName: String
     let userID: Int

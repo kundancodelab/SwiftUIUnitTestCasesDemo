@@ -21,7 +21,9 @@ struct LoginHandler {
                 // return it back to the caller
                 completionHandler(LoginData(errorMessage: nil, response: response))
             }
+        } else {
+            completionHandler(LoginData(errorMessage: validationResult.message, response: nil))
         }
-        completionHandler(LoginData(errorMessage: validationResult.message, response: nil))
+       
     }
 }

@@ -7,12 +7,12 @@
 
 import Foundation
 
-enum LoginEndpoints {
+enum AuthenticationEndpoints {
     case login
     case signUp
 }
 
-extension LoginEndpoints: EndPointType {
+extension AuthenticationEndpoints: EndPointType {
     var baseURL: String {
        "www.google.com"
     }
