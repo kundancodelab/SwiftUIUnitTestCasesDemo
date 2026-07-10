@@ -19,6 +19,10 @@ struct LoginValidation {
             return ValidationResponse(message: "email id is invalid", isValid: false)
         }
         
+        guard request.userPassword.count >= 6 else {
+            return ValidationResponse(message: "password should be minimum 6 characters", isValid: false)
+        }
+        
         return ValidationResponse(message: nil, isValid: true)
     }
 }

@@ -86,4 +86,43 @@ class LoginValidationUnitTests: XCTestCase {
         XCTAssertTrue(result.isValid)
         XCTAssertNil(result.message)
     }
+    
+    func test_LoginValidation_With_InvalidCapitialLetterInEmail_Returns_ValidationSuccess(){
+        // ARRANGE
+        let validation = LoginValidation()
+        let request = LoginRequest(userEmail: "codecat15@gmail.coM", userPassword: "test")
+        // ACT
+        let result = validation.validate(request: request)
+        // ASSERT
+        XCTAssertTrue(result.isValid)
+        XCTAssertNil(result.message)
+     
+    }
+    
+    
+    func test_LoginValidation_With_EnteredLessThanSixCharacterInPassword_Returns_ValidationFailure(){
+        // ARRANGE
+        let validation = LoginValidation()
+        let request = LoginRequest(userEmail: "codecat15@gmail.com", userPassword: "Test")
+        // ACT
+        let result = validation.validate(request: request)
+        // ASSERT
+        XCTAssertFalse(result.isValid)
+        XCTAssertNotNil(result.message)
+     
+    }
+    
+    
+    func test_LoginValidation_With_EnteredCorrectPassword_Returns_ValidationSuccess(){
+        // ARRANGE
+        let validation = LoginValidation()
+        let request = LoginRequest(userEmail: "codecat15@gmail.com", userPassword: "Test@123")
+        // ACT
+        let result = validation.validate(request: request)
+        // ASSERT
+        XCTAssertTrue(result.isValid)
+        XCTAssertNil(result.message)
+     
+    }
+    
 }
