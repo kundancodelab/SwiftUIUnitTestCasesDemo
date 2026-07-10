@@ -28,7 +28,7 @@
 		B5C521BC300172070081E65C /* NetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521B5300172070081E65C /* NetworkClient.swift */; };
 		B5C521BD300172070081E65C /* EndPointType.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521B8300172070081E65C /* EndPointType.swift */; };
 		B5C521BE300172070081E65C /* APIErrorResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521B7300172070081E65C /* APIErrorResponse.swift */; };
-		B5C521BF300172070081E65C /* BugsReportingEndPoints.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521B9300172070081E65C /* BugsReportingEndPoints.swift */; };
+		B5C521BF300172070081E65C /* AuthenticationEndpoints.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521B9300172070081E65C /* AuthenticationEndpoints.swift */; };
 		B5C521C0300172070081E65C /* DataError.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521B6300172070081E65C /* DataError.swift */; };
 		B5C521CB300172340081E65C /* NavigationRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521CA300172340081E65C /* NavigationRouter.swift */; };
 		B5C521CE300172C80081E65C /* SignUpRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521CD300172C80081E65C /* SignUpRequest.swift */; };
@@ -71,7 +71,7 @@
 		B5C521B6300172070081E65C /* DataError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataError.swift; sourceTree = "<group>"; };
 		B5C521B7300172070081E65C /* APIErrorResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIErrorResponse.swift; sourceTree = "<group>"; };
 		B5C521B8300172070081E65C /* EndPointType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EndPointType.swift; sourceTree = "<group>"; };
-		B5C521B9300172070081E65C /* BugsReportingEndPoints.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BugsReportingEndPoints.swift; sourceTree = "<group>"; };
+		B5C521B9300172070081E65C /* AuthenticationEndpoints.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticationEndpoints.swift; sourceTree = "<group>"; };
 		B5C521CA300172340081E65C /* NavigationRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationRouter.swift; sourceTree = "<group>"; };
 		B5C521CD300172C80081E65C /* SignUpRequest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpRequest.swift; sourceTree = "<group>"; };
 		B5C521CF300172D50081E65C /* SignUpResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpResponse.swift; sourceTree = "<group>"; };
@@ -304,7 +304,7 @@
 		B5C521BA300172070081E65C /* Endpoints */ = {
 			isa = PBXGroup;
 			children = (
-				B5C521B9300172070081E65C /* BugsReportingEndPoints.swift */,
+				B5C521B9300172070081E65C /* AuthenticationEndpoints.swift */,
 			);
 			path = Endpoints;
 			sourceTree = "<group>";
@@ -465,7 +465,7 @@
 				B5C521D2300172E40081E65C /* SignUpData.swift in Sources */,
 				B5C521BE300172070081E65C /* APIErrorResponse.swift in Sources */,
 				B5C521CB300172340081E65C /* NavigationRouter.swift in Sources */,
-				B5C521BF300172070081E65C /* BugsReportingEndPoints.swift in Sources */,
+				B5C521BF300172070081E65C /* AuthenticationEndpoints.swift in Sources */,
 				B5C521C0300172070081E65C /* DataError.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

@@ -7,30 +7,30 @@
 
 import Foundation
 
-enum BugsReportingEndPoints {
-    case fetchAllBugs
-    case reportBugs(CreateBugTicketRequest)
+enum LoginEndpoints {
+    case login
+    case signUp
 }
 
 extension BugsReportingEndPoints: EndPointType {
     var baseURL: String {
-        Config.baseUrl()
+       "www.google.com"
     }
     
     var path: String {
       switch self {
-            case .fetchAllBugs:
-          return "/bugs"
-      case .reportBugs:
-          return "/bugs"
+            case .login:
+          return "/login"
+      case .signUp:
+          return "/signUp"
         }
     }
     
     var url: URL? {
         switch self {
-        case .fetchAllBugs:
+        case .login:
             return URL(string: "\(baseURL)\(path)")
-        case .reportBugs:
+        case .signUp:
             return URL(string: "\(baseURL)\(path)")
         }
        
@@ -38,9 +38,9 @@ extension BugsReportingEndPoints: EndPointType {
     
     var httpMethod:     HTTPMethods? {
         switch self {
-        case .fetchAllBugs:
-            return .get
-        case .reportBugs:
+        case .login:
+            return .post
+        case .signUp:
             return .post
         }
     }
