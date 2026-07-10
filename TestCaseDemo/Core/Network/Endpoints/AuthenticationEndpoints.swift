@@ -12,7 +12,7 @@ enum LoginEndpoints {
     case signUp
 }
 
-extension BugsReportingEndPoints: EndPointType {
+extension LoginEndpoints: EndPointType {
     var baseURL: String {
        "www.google.com"
     }
