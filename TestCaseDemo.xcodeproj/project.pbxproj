@@ -25,6 +25,12 @@
 		B5BD265D3000F299000F9B8F /* LoginHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5BD265C3000F299000F9B8F /* LoginHandler.swift */; };
 		B5BD26703000F814000F9B8F /* LoginValidationUnitTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5BD266D3000F814000F9B8F /* LoginValidationUnitTests.swift */; };
 		B5BD26713000F814000F9B8F /* TestCaseDemoTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5BD266E3000F814000F9B8F /* TestCaseDemoTests.swift */; };
+		B5C521BC300172070081E65C /* NetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521B5300172070081E65C /* NetworkClient.swift */; };
+		B5C521BD300172070081E65C /* EndPointType.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521B8300172070081E65C /* EndPointType.swift */; };
+		B5C521BE300172070081E65C /* APIErrorResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521B7300172070081E65C /* APIErrorResponse.swift */; };
+		B5C521BF300172070081E65C /* BugsReportingEndPoints.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521B9300172070081E65C /* BugsReportingEndPoints.swift */; };
+		B5C521C0300172070081E65C /* DataError.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521B6300172070081E65C /* DataError.swift */; };
+		B5C521CB300172340081E65C /* NavigationRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521CA300172340081E65C /* NavigationRouter.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -58,6 +64,12 @@
 		B5BD26623000F7F9000F9B8F /* TestCaseDemoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TestCaseDemoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		B5BD266D3000F814000F9B8F /* LoginValidationUnitTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginValidationUnitTests.swift; sourceTree = "<group>"; };
 		B5BD266E3000F814000F9B8F /* TestCaseDemoTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestCaseDemoTests.swift; sourceTree = "<group>"; };
+		B5C521B5300172070081E65C /* NetworkClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkClient.swift; sourceTree = "<group>"; };
+		B5C521B6300172070081E65C /* DataError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataError.swift; sourceTree = "<group>"; };
+		B5C521B7300172070081E65C /* APIErrorResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIErrorResponse.swift; sourceTree = "<group>"; };
+		B5C521B8300172070081E65C /* EndPointType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EndPointType.swift; sourceTree = "<group>"; };
+		B5C521B9300172070081E65C /* BugsReportingEndPoints.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BugsReportingEndPoints.swift; sourceTree = "<group>"; };
+		B5C521CA300172340081E65C /* NavigationRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationRouter.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -149,6 +161,8 @@
 		B5BD26353000EE12000F9B8F /* Core */ = {
 			isa = PBXGroup;
 			children = (
+				B5C521C53001721A0081E65C /* Router */,
+				B5C521BB300172070081E65C /* Network */,
 			);
 			path = Core;
 			sourceTree = "<group>";
@@ -280,6 +294,34 @@
 			path = TestCaseDemoTests;
 			sourceTree = "<group>";
 		};
+		B5C521BA300172070081E65C /* Endpoints */ = {
+			isa = PBXGroup;
+			children = (
+				B5C521B9300172070081E65C /* BugsReportingEndPoints.swift */,
+			);
+			path = Endpoints;
+			sourceTree = "<group>";
+		};
+		B5C521BB300172070081E65C /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				B5C521B5300172070081E65C /* NetworkClient.swift */,
+				B5C521B6300172070081E65C /* DataError.swift */,
+				B5C521B7300172070081E65C /* APIErrorResponse.swift */,
+				B5C521B8300172070081E65C /* EndPointType.swift */,
+				B5C521BA300172070081E65C /* Endpoints */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		B5C521C53001721A0081E65C /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				B5C521CA300172340081E65C /* NavigationRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -399,6 +441,12 @@
 				B5BD26473000EF15000F9B8F /* LoginView.swift in Sources */,
 				B5BD26453000EF0E000F9B8F /* LoginViewModel.swift in Sources */,
 				B5BD264D3000F047000F9B8F /* ValidResponse.swift in Sources */,
+				B5C521BC300172070081E65C /* NetworkClient.swift in Sources */,
+				B5C521BD300172070081E65C /* EndPointType.swift in Sources */,
+				B5C521BE300172070081E65C /* APIErrorResponse.swift in Sources */,
+				B5C521CB300172340081E65C /* NavigationRouter.swift in Sources */,
+				B5C521BF300172070081E65C /* BugsReportingEndPoints.swift in Sources */,
+				B5C521C0300172070081E65C /* DataError.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
