@@ -34,6 +34,7 @@
 		B5C521CE300172C80081E65C /* SignUpRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521CD300172C80081E65C /* SignUpRequest.swift */; };
 		B5C521D0300172D50081E65C /* SignUpResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521CF300172D50081E65C /* SignUpResponse.swift */; };
 		B5C521D2300172E40081E65C /* SignUpData.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521D1300172E40081E65C /* SignUpData.swift */; };
+		B5C521D4300174E60081E65C /* SignUpValidationUnitTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521D3300174E60081E65C /* SignUpValidationUnitTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -76,6 +77,7 @@
 		B5C521CD300172C80081E65C /* SignUpRequest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpRequest.swift; sourceTree = "<group>"; };
 		B5C521CF300172D50081E65C /* SignUpResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpResponse.swift; sourceTree = "<group>"; };
 		B5C521D1300172E40081E65C /* SignUpData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpData.swift; sourceTree = "<group>"; };
+		B5C521D3300174E60081E65C /* SignUpValidationUnitTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpValidationUnitTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -295,8 +297,9 @@
 		B5BD266F3000F814000F9B8F /* TestCaseDemoTests */ = {
 			isa = PBXGroup;
 			children = (
-				B5BD266D3000F814000F9B8F /* LoginValidationUnitTests.swift */,
 				B5BD266E3000F814000F9B8F /* TestCaseDemoTests.swift */,
+				B5C521D6300174FA0081E65C /* LoginValidationUnitTests */,
+				B5C521D5300174EC0081E65C /* SignUpValidationUnitTests */,
 			);
 			path = TestCaseDemoTests;
 			sourceTree = "<group>";
@@ -337,6 +340,22 @@
 				B5C521D1300172E40081E65C /* SignUpData.swift */,
 			);
 			path = SignUpAPIModels;
+			sourceTree = "<group>";
+		};
+		B5C521D5300174EC0081E65C /* SignUpValidationUnitTests */ = {
+			isa = PBXGroup;
+			children = (
+				B5C521D3300174E60081E65C /* SignUpValidationUnitTests.swift */,
+			);
+			path = SignUpValidationUnitTests;
+			sourceTree = "<group>";
+		};
+		B5C521D6300174FA0081E65C /* LoginValidationUnitTests */ = {
+			isa = PBXGroup;
+			children = (
+				B5BD266D3000F814000F9B8F /* LoginValidationUnitTests.swift */,
+			);
+			path = LoginValidationUnitTests;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -475,6 +494,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				B5BD26703000F814000F9B8F /* LoginValidationUnitTests.swift in Sources */,
+				B5C521D4300174E60081E65C /* SignUpValidationUnitTests.swift in Sources */,
 				B5BD26713000F814000F9B8F /* TestCaseDemoTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
