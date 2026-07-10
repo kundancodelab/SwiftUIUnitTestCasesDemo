@@ -9,6 +9,7 @@
 import Foundation
 import SwiftUI
 
+import Combine
 
 protocol NavigationDestination {
     associatedtype Destination:View

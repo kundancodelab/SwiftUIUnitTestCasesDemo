@@ -31,6 +31,9 @@
 		B5C521BF300172070081E65C /* BugsReportingEndPoints.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521B9300172070081E65C /* BugsReportingEndPoints.swift */; };
 		B5C521C0300172070081E65C /* DataError.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521B6300172070081E65C /* DataError.swift */; };
 		B5C521CB300172340081E65C /* NavigationRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521CA300172340081E65C /* NavigationRouter.swift */; };
+		B5C521CE300172C80081E65C /* SignUpRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521CD300172C80081E65C /* SignUpRequest.swift */; };
+		B5C521D0300172D50081E65C /* SignUpResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521CF300172D50081E65C /* SignUpResponse.swift */; };
+		B5C521D2300172E40081E65C /* SignUpData.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C521D1300172E40081E65C /* SignUpData.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -70,6 +73,9 @@
 		B5C521B8300172070081E65C /* EndPointType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EndPointType.swift; sourceTree = "<group>"; };
 		B5C521B9300172070081E65C /* BugsReportingEndPoints.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BugsReportingEndPoints.swift; sourceTree = "<group>"; };
 		B5C521CA300172340081E65C /* NavigationRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationRouter.swift; sourceTree = "<group>"; };
+		B5C521CD300172C80081E65C /* SignUpRequest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpRequest.swift; sourceTree = "<group>"; };
+		B5C521CF300172D50081E65C /* SignUpResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpResponse.swift; sourceTree = "<group>"; };
+		B5C521D1300172E40081E65C /* SignUpData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpData.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -195,6 +201,7 @@
 			isa = PBXGroup;
 			children = (
 				B5BD263D3000EE9F000F9B8F /* LoginAPIModels */,
+				B5C521CC300172A50081E65C /* SignUpAPIModels */,
 			);
 			path = Model;
 			sourceTree = "<group>";
@@ -322,6 +329,16 @@
 			path = Router;
 			sourceTree = "<group>";
 		};
+		B5C521CC300172A50081E65C /* SignUpAPIModels */ = {
+			isa = PBXGroup;
+			children = (
+				B5C521CD300172C80081E65C /* SignUpRequest.swift */,
+				B5C521CF300172D50081E65C /* SignUpResponse.swift */,
+				B5C521D1300172E40081E65C /* SignUpData.swift */,
+			);
+			path = SignUpAPIModels;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -427,10 +444,12 @@
 			buildActionMask = 2147483647;
 			files = (
 				B5BD262E3000EDCF000F9B8F /* ContentView.swift in Sources */,
+				B5C521CE300172C80081E65C /* SignUpRequest.swift in Sources */,
 				B5BD262F3000EDCF000F9B8F /* TestCaseDemoApp.swift in Sources */,
 				B5BD26383000EE33000F9B8F /* String+Extension.swift in Sources */,
 				B5BD263F3000EEC9000F9B8F /* LoginRequest.swift in Sources */,
 				B5BD264B3000F028000F9B8F /* LoginValidation.swift in Sources */,
+				B5C521D0300172D50081E65C /* SignUpResponse.swift in Sources */,
 				B5BD26543000F0CC000F9B8F /* RequestPasswordValidation.swift in Sources */,
 				B5BD26413000EED3000F9B8F /* LoginResponse.swift in Sources */,
 				B5BD26433000EEFD000F9B8F /* LoginData.swift in Sources */,
@@ -443,6 +462,7 @@
 				B5BD264D3000F047000F9B8F /* ValidResponse.swift in Sources */,
 				B5C521BC300172070081E65C /* NetworkClient.swift in Sources */,
 				B5C521BD300172070081E65C /* EndPointType.swift in Sources */,
+				B5C521D2300172E40081E65C /* SignUpData.swift in Sources */,
 				B5C521BE300172070081E65C /* APIErrorResponse.swift in Sources */,
 				B5C521CB300172340081E65C /* NavigationRouter.swift in Sources */,
 				B5C521BF300172070081E65C /* BugsReportingEndPoints.swift in Sources */,
